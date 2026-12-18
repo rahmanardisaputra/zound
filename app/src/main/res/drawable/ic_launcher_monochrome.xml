@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer subtle sonic ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Bold geometric Z with central play cutout feel -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,37 H71 V43.5 L49.5,64.5 H71 V71 H37 V64.5 L58.5,43.5 H37 Z" />
+    <!-- Center play accent -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,48.5 L60.5,54 L50,59.5 Z" />
+</vector>

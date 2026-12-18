@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Crimson disc -->
+    <path android:pathData="M32,4 A28,28 0 1,1 31.99,4 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="56"
+                android:endY="56"
+                android:startX="10"
+                android:startY="8"
+                android:type="linear">
+                <item
+                    android:color="#FFFF1744"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFD50026"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Subtle inner ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,8.5 A23.5,23.5 0 1,1 31.99,8.5 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#38FFFFFF" />
+    <!-- Sonic arcs -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43.5,25.5 A13,13 0 0,1 45,32"
+        android:strokeWidth="2.2"
+        android:strokeColor="#D9FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M20.5,38.5 A13,13 0 0,1 19,32"
+        android:strokeWidth="2.2"
+        android:strokeColor="#D9FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Top bar & diagonal of Z -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,19.5 H44 V24.5 L35.2,32 L31.6,28.8 L36.6,24.5 H20 Z" />
+    <!-- Bottom bar & diagonal of Z -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,39.5 L28.8,32 L32.4,35.2 L27.4,39.5 H44 V44.5 H20 Z" />
+    <!-- Centered Play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,26.8 L37.8,32 L29,37.2 Z" />
+</vector>
